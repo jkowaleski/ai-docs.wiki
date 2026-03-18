@@ -5,7 +5,7 @@
 A managed remote Model Context Protocol (MCP) server that provides assistants and agents with secure, authenticated access to AWS services through natural language interactions.
 
 - Consolidates capabilities from AWS Knowledge MCP and AWS API MCP into a single unified surface
-- Use Agent SOPs to set up production VPCs, deploy serverless applications, or configure monitoring across multiple AWS services
+- Uses Agent SOPs to set up production VPCs, deploy serverless applications, or configure monitoring across multiple AWS services
 - Set up billing alerts, provision and configure infrastructure
 - Make authenticated API calls
 
@@ -64,62 +64,4 @@ Support for:
 ---
 
 ## Amazon Bedrock Features
-
-### Amazon Nova 2 Lite Model
-
-Amazon Nova 2 Lite is a foundation model available through Amazon Bedrock, designed for cost-effective inference across a range of generative AI tasks.
-
-### Streamlit-Based Application
-
-Build interactive front-ends for Bedrock-powered agents and workflows using Streamlit. Provides a rapid prototyping layer for conversational AI interfaces backed by Bedrock models.
-
-### Memory Client
-
-Enables persistent conversational memory for agents, allowing them to retain context across sessions and recall prior interactions for more coherent, stateful conversations.
-
-### AgentCire Starter Kit
-
-A starter kit for bootstrapping agent development on Amazon Bedrock, providing scaffolding, example configurations, and patterns for building production-ready AI agents.
-
-### OTEL Instrumentation
-
-OpenTelemetry (OTEL) instrumentation for observability into MCP server and agent interactions. Provides tracing, metrics, and logging for:
-- Request/response latency
-- Tool invocation tracking
-- Error rates and debugging
-
-### SSM Parameters
-
-AWS Systems Manager Parameter Store integration for managing configuration and secrets used by MCP servers and Bedrock agents. Store API keys, feature flags, model IDs, and environment-specific configuration securely with IAM-scoped access.
-
----
-
-## Architecture Overview
-
-
-MCP Client (IDE / Agent)
-       │
-       │ HTTPS
-       ▼
-┌──────────────────────┐
-│   AWS MCP Server     │
-│  ┌────────────────┐  │
-│  │  Agent SOPs    │  │
-│  │  Knowledge     │  │
-│  │  API Tools     │  │
-│  └────────────────┘  │
-└──────┬───────────────┘
-      │ IAM Auth
-      ▼
-┌──────────────────────┐
-│   AWS Services       │
-│  (Bedrock, EC2,      │
-│   Lambda, VPC, etc.) │
-└──────────────────────┘
-
-## Prerequisites
-
-- An AWS account with appropriate IAM permissions
-- An MCP-compatible client (IDE plugin, CLI tool, or custom agent)
-- AWS credentials configured (IAM Identity Center, access keys, or IAM roles)
 
