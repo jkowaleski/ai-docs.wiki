@@ -24,8 +24,8 @@ A summary of the latest AI developments relevant to cloud engineering and infras
 
 Sources: [The Hacker News](https://thehackernews.com/)
 
-- **Google AI trade secret theft** — A former Google engineer was convicted for stealing over 500 confidential files related to Google's AI infrastructure and sharing them with Chinese tech companies. A reminder to audit access controls on sensitive IP.
-- **CursorJack attack** — A new exploit abuses Cursor IDE's support for MCP (Model Context Protocol) deep links to enable local command execution or install malicious remote MCP servers. Developers are especially at risk given their elevated permissions and access to sensitive assets like credentials, infrastructure configs, and source code.
+- **Google AI trade secret theft** — A former Google engineer was convicted for stealing over 500 confidential files related to Google's AI infrastructure and sharing them with Chinese tech companies.
+- **CursorJack attack** — A new exploit abuses Cursor IDE's support for MCP deep links to enable local command execution or install malicious remote MCP servers. Developers are especially at risk given their elevated permissions and access to sensitive assets like credentials, infrastructure configs, and source code.
 
 > **Action item for cloud teams:** Review MCP server configurations and IDE plugin permissions across your org. Restrict deep link handling where possible.
 
@@ -54,7 +54,7 @@ Sources: [The Hacker News](https://thehackernews.com/)
 
 - **Atlassian** replaced 10% of its global workforce (~1,600 employees) to pivot toward AI, including replacing its CTO with two new AI-focused CTOs
 - **Amazon, Oracle**, and others continue making significant job cuts as they redirect investment toward AI
-- **Josh.ai** — An AI-first smart home platform offering personalized scene creation and camera-based surveillance. First platform to use AI natively for home control. Worth watching for IoT/edge compute implications, though security and privacy concerns remain open questions.
+- **Josh.ai** — An AI-first smart home platform offering personalized scene creation and camera-based surveillance. First platform to use AI natively for home control.
 
 ---
 
@@ -73,10 +73,6 @@ Sources: [The Hacker News](https://thehackernews.com/)
 ### AWS–OpenAI $100B Partnership
 
 A landmark deal signaling massive investment in AI infrastructure on AWS. Expect expanded GPU availability, new managed AI services, and deeper OpenAI model integration across AWS.
-
-### Dell Data Orchestration Engine
-
-Dell's new offering for managing AI data pipelines — relevant for teams dealing with large-scale training data and model serving infrastructure.
 
 ### AI Spending Forecast
 
