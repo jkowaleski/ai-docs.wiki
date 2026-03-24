@@ -1,1 +1,1 @@
-Welcome to the bedrock-workshop-docs wiki!
+Personal documentation and research
