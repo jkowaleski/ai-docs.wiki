@@ -26,7 +26,7 @@ An emerging threat actor group that surfaced in late 2025, specializing in cloud
 
 - Targets exposed Docker APIs, Kubernetes clusters, and CI/CD pipelines
 - 61% of attacks target Azure, 36% target AWS
-- Uses older, well-known attack methods but at high speed with heavy automation
+- Uses older, well-known attack methods but at a high speed with heavy automation
 
 ## Apple's Next-Gen Siri — "Campo" (iOS 27)
 
@@ -45,20 +45,20 @@ Google released TurboQuant, a compression algorithm for LLM inference that targe
 - No retraining or model-specific tuning required — it's a drop-in optimization
 - Practical impact: a long conversation that required ~1,240 GB of memory now needs ~200 GB, enabling cheaper infrastructure or much larger models on the same hardware
 
-## Takeaways
+## Takeaways from the week
 
 ### Working with AI Coding Assistants
 
-- Ask lots of clarifying questions and make requirements explicit before generating code
-- Spacelift module consumer report experience:
-  - Original fully AI-generated script was ~400 lines with several data accuracy errors
+- Ask lots of clarifying questions and make requirements clear before generating code
+- Spacelift terraform module versioning report:
+  - My original fully AI-generated script was ~400 lines with several data accuracy errors
   - Rebuilt by starting simple with `spacectl` commands, validating outputs, then composing into a shell script
   - Final version: ~100 lines with cleaner code, proper error checking, and more consistent data
 - Lesson: AI-generated code needs human validation at each step — start small, verify, then build up
 
-### AI-Powered Creativity (Jeremy Utley — "How to Master AI Powered Creativity in Just 13 Minutes")
+### AI-Powered Creativity (Jeremy Utley — "How to Master AI Powered Creativity in Just 13 Minutes") https://www.youtube.com/watch?v=wv779vmyPVY 
 
 - Use AI to identify your own knowledge gaps and generate new ideas
-- Try asking AI to interview you about your job and experience, then provide 2 obvious and 2 non-obvious suggestions
+- Try asking AI to ask you questions about your job and experience, then provide 2 obvious and 2 non-obvious suggestions
 - Prompt with: *"What do you need to know from me in order to give the best response?"*
 - Humans tend to fixate on early solutions, making it hard to reach a creative state — treat AI as a teammate, not just a tool
