@@ -1,1 +1,0 @@
-Personal documentation and research
