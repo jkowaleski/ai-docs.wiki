@@ -4,8 +4,7 @@
 
 
 ### Commands
-```pwd```: print current working directory<br>
-```cd ..```: move working directory up one level<br>
+
 ```cat```: (concatenate) used to read, display, concatenate, and display files<br>
 ```grep```: search for specific text patterns or strings within files
 * -i: Ignore case distinctions.
