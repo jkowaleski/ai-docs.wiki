@@ -13,4 +13,10 @@
 - Val Kilmer was cast as a priest in the movie five years prior to his death but was too sick to make it to the set. The filming was pushed back several years due to COVID.
 - The film writer designed the role around him and his family also felt that the movie was very important to Kilmer. 
 - It has been reported that Kilmer is featured in "a significant part" of the film, both in his younger and older years, and his voice is also in the movie.
-- The 
+
+## Open AI's Codex - 4/16
+- Connected to your Chat GPT account, but works across multiple surfaces; can work locally and plug into your existing tools
+- Pay as you go model for teams
+- Automate PR reviews, and continuously scan for vulnerabilities
+- Said to have more thorough designs, comprehensive testing, and high signal code review 
+-Codex works unprompted, picking up routine work like alert monitoring, CI/CD and more.
