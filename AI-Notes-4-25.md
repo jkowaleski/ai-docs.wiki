@@ -1,4 +1,4 @@
-# AI News Roundup 4/22
+# AI News Roundup 4/25
 
 ## Mythos Updates - 4/22
 - A small group of people gained access to Claude Mythos
