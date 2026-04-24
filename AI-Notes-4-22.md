@@ -1,9 +1,6 @@
 # AI News Roundup 4/22
 
 ## Mythos Updates - 4/22
-[BBC](https://www.bbc.com/news/articles/cy41zejp9pk)
-[Yahoo Finance](https://finance.yahoo.com/sectors/technology/article/anthropic-investigating-report-of-unauthorized-access-of-powerful-mythos-model-160312301.html)
-
 - A small group of people gained access to Claude Mythos
 - This was most likely through misuse of access; Mythos has been released to some tech and financial companies, but this relies on those companies making sure their access is tightly controlled
 - No breaches detected but it has been reported that this group of users accessed Mythos through various methods, including "one person's access to Anthropic via a third party vendor they worked for"
@@ -31,9 +28,7 @@
   - diffusion models: create data by iteratively refining noise, excelling at high-fidelity image generation but slower; great for image/video generation
   - hybrid approaches: hybrid models use an AR mechanism to "plan" or create a "skeleton" of the output, which the diffusion model then fills in or refines with high precision, often in parallel
 
-## [DeepSeek - 4/23](https://www.cnbc.com/2026/04/24/deepseek-v4-llm-preview-open-source-ai-competition-china.html]=) 
-
-https://www.ft.com/content/abde4e1e-c69a-4cc4-ad96-d88308314298?syn-25a6b1a6=1
+## [DeepSeek - 4/23]
 - DeepSeek released its V4 open-source models, including "pro" and "flash" versions, which are said to have major improvements in knowledge, reasoning, and with their agentic capabilities
 - The previous model, V3, was released in late 2024
 - Both V4 Pro and Flash are open-source
