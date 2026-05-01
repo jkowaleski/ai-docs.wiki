@@ -33,6 +33,8 @@
 - Others say that overly stringent regulation could make the chatbots less useful to others.
 - The amount of civil and criminal investigations into AI companies is on the rise.
 
-Anthropic/The Pentagon - 5/1
-- As stat
-
+Meta Buys Robotics Startup- 5/1
+- Meta has acquired a humanoid robotics startup called Assured Robot Intelligence 
+- A Meta spokesperson shared that Assured Robot Intelligence is at the frontier of robot intelligence designed to enable robots to understand, predict, and adapt to human behaviors in complex and dynamic environments
+  - The startup has been building models for robots to perform physical labor like household chores
+- Meta researchers have been working on humanoid robotics tech for years, and a leaked memo from a year ago shared that they had ambitions to build a robot
