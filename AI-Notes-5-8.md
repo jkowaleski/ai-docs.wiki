@@ -5,3 +5,4 @@
 - Fidelity has shared that human investigators will still make the final devisions on cases. 
 - Fidelity's stock went down over 25% this year before this deal, due to the emergence of advanced AI models. Their stock rose 6.6% on Monday after a report was published on this partnership.
 
+
