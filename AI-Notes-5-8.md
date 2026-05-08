@@ -8,3 +8,8 @@
 ## [US AI Board - 5/5](https://www.cnbc.com/2026/05/05/ai-oversight-trump-google-microsoft-xai.html) 
 - The Center for AI Standards and Innovation in the US announced agreements with Google, DeepMind, Microsoft, and xAI that will allow the US government to evaluate AI models before making them publicly available
 - The White House has allegedly been weighing the creation of a new AI group that would explore potential oversight procedures, which would include tech executives and government officials. This is not publicly released news.
+
+## [AI Generated Audio (Spotify) - 5/7](https://techcrunch.com/2026/05/07/spotify-wants-to-become-the-home-for-ai-generated-personal-audio/)
+- Spotify has a new CLI tool, which is in beta, that allows users to create a podcast and import it to spotify.
+- Basically the user has to create their own personal audio using their choice of AI tool and listen via spotify.
+
