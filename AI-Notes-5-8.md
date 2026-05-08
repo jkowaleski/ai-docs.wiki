@@ -10,6 +10,10 @@
 - The White House has allegedly been weighing the creation of a new AI group that would explore potential oversight procedures, which would include tech executives and government officials. This is not publicly released news.
 
 ## [AI Generated Audio (Spotify) - 5/7](https://techcrunch.com/2026/05/07/spotify-wants-to-become-the-home-for-ai-generated-personal-audio/)
-- Spotify has a new CLI tool, which is in beta, that allows users to create a podcast and import it to spotify.
-- Basically the user has to create their own personal audio using their choice of AI tool and listen via spotify.
+- Spotify has a new CLI tool, which is in beta, that allows users to create a podcast and import it to Spotify.
+- Basically the user has to create their own personal audio using their choice of AI tool and listen via Spotify.
 
+## AWS 'Modernize Your Workflows' - 5/5
+- **Amazon WorkSpaces** now enables AI agents to securely access and operate desktop applications running inside managed Workspaces environments to complete complex business workflows
+-Existing controls and and compliance policies stay in tact
+- AI Agent -> Agent Access MCP Endpoint -> Workspaces Applications
