@@ -14,4 +14,18 @@ _Personal thoughts:_
 - It is able to highlight important updates in your gmail, track flight information, and access the Health app on iPhone.
 - The most useful feature for me was talking to the agent over messages because it was able to provide lots of ideas for what is going on in Chicago this weekend.
 
-## Autoscientist: Training AI Models - 5/13
+## AI, ML, and DL
+- AI: simulating something with a computer that matches or exceeds human intelligence
+  - AI started around the 1950s as a research project
+  - Then came Lisp and Prolog languages and expert systems 
+- ML: Strengths include predicting and discovering patterns, outliers
+  - Became popular in the 2010s
+- Deep Learning (DL): Neural networks simulate and mimic how the human brain works
+  - The results aren't always consistent just like the human brain is not always consistent 
+  - Also popularized in the 2010s
+- GenAI: Generative technologies
+  - LLMs are foundation models that predict far in advance
+    - Audio and video models that can create deepfakes (creating audio like human voices)
+    - Becoming popular in the 2020s
+
+Foundation models have led to a significant boom in AI
