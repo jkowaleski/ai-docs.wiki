@@ -8,11 +8,11 @@
 - Possible future issue as it uses a Mac app to access iMessage and apple generally doesn't allow third-party apps to access iMessage.
 
 _Personal thoughts:_
-- Free trail for a week is offered
-- It's not great, you cannot connect to your messages unless you airdrop a file to your Mac.
+- Free trial for a week is offered
+- Can't connect to your messages without having a Mac.
 - Limited apps that can be connected
-- It is able to highlight important updates in your gmail, track flight information, and access the Health app on iPhone.
-- The most useful feature for me was talking to the agent over messages because it was able to provide lots of ideas for what is going on in Chicago this weekend.
+- The app can highlight important updates in your gmail, track flight information, and access the Health app on iPhone.
+- The chat is over messages (iMessages/WhatsApp)
 
 ## AI, ML, and DL
 - AI: simulating something with a computer that matches or exceeds human intelligence
@@ -28,4 +28,4 @@ _Personal thoughts:_
     - Audio and video models that can create deepfakes (creating audio like human voices)
     - Becoming popular in the 2020s
 
-Foundation models have led to a significant boom in AI
+
