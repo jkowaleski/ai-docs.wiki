@@ -1,6 +1,6 @@
 # AI Research
 
-## (AI Powered Pet Translator)[https://www.vice.com/en/article/this-device-claims-it-can-translate-what-your-pet-is-saying-with-95-accuracy/]
+## [AI Powered Pet Translator](https://www.vice.com/en/article/this-device-claims-it-can-translate-what-your-pet-is-saying-with-95-accuracy/)
 - A Chinese startup recently launched preorders for an AI-powered pet translator called PettiChat, built on Alibaba Cloud’s Tongyi Qianwen AI models
 - The device clips around the pet's neck and claims to interpret vocalizations, emotions, and behavioral language with an accuracy rate approaching 95% (according to the company)
 - The 95% accuracy rate has created some suspicion as there are no studies or independent testing and the company was founded in January 2026
@@ -13,4 +13,16 @@
 - LeCun believes that AI models should not just be able to predict the next action, but rather internally model reality itself and plan accordingly.
 - LLMs are very skilled with math and coding but not good at explains concepts and acting as software architects; They can't solve problems that they haven't been trained to do
 - He predicts that current LLMs cannot achieve genuine machine intelligence on their own and 
+# AWS News
+## [Building AI Agents for Business Support](https://aws.amazon.com/blogs/machine-learning/building-ai-agents-for-business-support-using-amazon-bedrock-agentcore/)
+
+## [Dataset Management in Bedrock AgentCore - 5/28](https://aws.amazon.com/blogs/machine-learning/build-a-test-suite-that-grows-with-your-agent-with-dataset-management-in-amazon-bedrock-agentcore/)
+- This article provides an example of how you can build a test suite that grows with your agent using dataset management 
+
+*Datasets in Bedrock AgentCore:*
+- Predefined scenarios
+- User simulation scenarios
+
+## Claude Opus 4.8 now in AWS  - 5/28
+
 
