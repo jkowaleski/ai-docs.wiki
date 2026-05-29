@@ -17,7 +17,11 @@
 ## Anthropic - 5/28
 - Anthropic has raised $65 billion in funding at a valuation of $965 million, exceeding OpenAI and making it the most valuable AI startup
 - Anthropic is in a sprint to go public before OpenAI
-- Claude Opus 4.8 
+- Claude Opus 4.8 was released the same day as this announcement 
+
+## [Illinois AI Safety Laws](https://www.ilga.gov/Legislation/BillStatus?DocTypeID=SB&DocNum=3444&GAID=18&SessionID=114&LegID=166392)
+- The state of Illinois just passed the AI Safety Measures Act, which states that developers of massive frontier AI models must implement strict safety and security protocols and publish a safety framework detailing how they address severe risks
+- If these standards are met, the developer should not be held liable for harm the model might have unintentionally caused
 
 # AWS News
 ## [Building AI Agents for Business Support](https://aws.amazon.com/blogs/machine-learning/building-ai-agents-for-business-support-using-amazon-bedrock-agentcore/)
