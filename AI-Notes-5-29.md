@@ -13,6 +13,12 @@
 - LeCun believes that AI models should not just be able to predict the next action, but rather internally model reality itself and plan accordingly.
 - LLMs are very skilled with math and coding but not good at explains concepts and acting as software architects; They can't solve problems that they haven't been trained to do
 - He predicts that current LLMs cannot achieve genuine machine intelligence on their own and 
+
+## Anthropic - 5/28
+- Anthropic has raised $65 billion in funding at a valuation of $965 million, exceeding OpenAI and making it the most valuable AI startup
+- Anthropic is in a sprint to go public before OpenAI
+- Claude Opus 4.8 
+
 # AWS News
 ## [Building AI Agents for Business Support](https://aws.amazon.com/blogs/machine-learning/building-ai-agents-for-business-support-using-amazon-bedrock-agentcore/)
 
