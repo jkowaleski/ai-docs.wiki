@@ -27,3 +27,10 @@
 - Bloomberg leaked photos of a new Siri app.
 - A new visual intelligence section is anticipated to be introduced in the camera app, which will use Google Image Search.
 - A new bill splitting feature on Apple Wallet is also rumored to be announced at the conference.
+
+## [Nate'a Newsletter on Opus 4.8 - 6/3](https://natesnewsletter.substack.com/p/opus-48-benchmark-model-selection)
+
+- Nate talks about how the release of Opus was not long-awaited, but rather strategically timed with Anthropic's funding announcement; like a placeholder release to show that they're making progress and still in the race 
+- Opus is not a daily driver because it does not work predictably when you scale up reasoning effort
+  - High is often a better reasoning scale than max (for Opus 4.8) which can be confusing - see [vending bench](https://andonlabs.com/evals/vending-bench-2)
+ 
