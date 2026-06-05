@@ -33,4 +33,5 @@
 - Nate talks about how the release of Opus was not long-awaited, but rather strategically timed with Anthropic's funding announcement; like a placeholder release to show that they're making progress and still in the race 
 - Opus is not a daily driver because it does not work predictably when you scale up reasoning effort
   - High is often a better reasoning scale than max (for Opus 4.8) which can be confusing - see [vending bench](https://andonlabs.com/evals/vending-bench-2)
+  - 4.8 thinks to itself for awhile to the point that it is often overthinking
  
