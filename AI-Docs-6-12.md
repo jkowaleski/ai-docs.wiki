@@ -25,3 +25,14 @@ Anthropic has received a lot of [backlash](https://www.wired.com/story/anthropic
 - The founders prototyped the app 3 years ago but set aside the project and pivoted to B2B SaaS solutions.
 - The app was resurfaced due to the maturation of AI, which made the idea much more feasible
 - The app also has a built-in AI assistant that you can ask for help 
+
+## [OpenAI](https://www.msn.com/en-in/money/news/chatgpt-a-superapp-openai-may-integrate-agents-coding-imaging-third-party-services-into-single-platform/ar-AA25hdfc?ocid=TobArticle&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1)
+
+- Chat GPT is reportedly planning its largest redesign of ChatGPT to date, aiming to transform the chatbot into a "superapp" that brings together AI agents, programming tools, image generations, and third party services into a single interface 
+- The redesign is expected to introduce new prompts and interface changes that steer users towards higher-value services, including partner platform like Canva and Booking.com
+- The remodeling is centered around a stronger emphasis on agents that can carry out tasks for users
+
+## AWS News
+- Claude Fable 5 is available as of 6/9
+- [Amazon Bedrock AgentCore Identity now supports bring-your-own secrets with AWS Secrets Manager](https://aws.amazon.com/about-aws/whats-new/2026/06/agentcore-identity-secrets-manager/)
+- [AWS Step Functions adds AgentCore-powered agentic reasoning step](https://aws.amazon.com/about-aws/whats-new/2026/06/aws-step-functions-agentcore/) —
