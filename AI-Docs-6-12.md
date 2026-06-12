@@ -9,3 +9,19 @@ Safeguards in the following areas:
   - Cybersecurity - to prevent cyber attacks
   - Biology and Chemistry: to prevent the development of bioweapons
   - Distillation: to prevent the recent large-scale attempts to extract Claude's capabilities to train competing models in authoritarian countries
+
+Anthropic has received a lot of [backlash](https://www.wired.com/story/anthropic-responds-to-backlash-on-claudes-secret-sabotage-on-ai-research/) regarding Fable, as users say that the model sabotaged researchers trying to use Claude to train competing AI models, which Anthropic bans in their terms of service
+- Anthropic says that the safeguards for AI development will now be made visible.
+- Critics say that degrading the model's performance was too far and hostile.
+
+## [Google sues Chinese cybercrime operation](https://techcrunch.com/2026/06/12/google-sues-alleged-chinese-cybercrime-operation-that-used-ai-to-send-scam-texts/)
+- Google is suing to dismantle the infrastructure behind nan alleged cybercrime operation that was powered by AI
+- The cybercrime network, called Outsider Enterprise, used AI to send scam messages impersonating Google and other brands to steal passwords/credit card information.
+- Google says this group has deployed 9,000 fake websites, 1 million fraudulent web domains and 2.5 million texts within a 2 week period. 
+
+## [Pool - An AI Application for Photos](https://techcrunch.com/2026/06/11/pools-new-app-turns-your-screenshots-into-a-searchable-memory-bank/)
+- Pool traces screenshots back to their original source, like Instagram posts, recipes, or links
+- The screenshots are treated like memories, meaning some will appear more relevant and some will disappear as time goes on
+- The founders prototyped the app 3 years ago but set aside the project and pivoted to B2B SaaS solutions.
+- The app was resurfaced due to the maturation of AI, which made the idea much more feasible
+- The app also has a built-in AI assistant that you can ask for help 
