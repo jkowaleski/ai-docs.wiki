@@ -16,7 +16,7 @@ Anthropic has received a lot of [backlash](https://www.wired.com/story/anthropic
 - Critics say that degrading the model's performance was too far and hostile.
 
 ## [Google sues Chinese cybercrime operation](https://techcrunch.com/2026/06/12/google-sues-alleged-chinese-cybercrime-operation-that-used-ai-to-send-scam-texts/)
-- Google is suing to dismantle the infrastructure behind nan alleged cybercrime operation that was powered by AI
+- Google is suing to dismantle the infrastructure behind an alleged cybercrime operation that was powered by AI
 - The cybercrime network, called Outsider Enterprise, used AI to send scam messages impersonating Google and other brands to steal passwords/credit card information.
 - Google says this group has deployed 9,000 fake websites, 1 million fraudulent web domains and 2.5 million texts within a 2 week period. 
 
